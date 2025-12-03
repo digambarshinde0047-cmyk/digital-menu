@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hotel Royale — Menu</title>
+   <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">HR</div>
+      <div>
+        <div class="hotel-name">Hotel Royale</div>
+        <div class="hotel-sub">Authentic flavours • Open 8:00 AM - 11:00 PM</div>
+      </div>
+    </div>
+    <div>
+      <div style="font-size:14px">Order for takeaway or dine-in</div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="controls">
+      <div class="search"><input id="search" type="text" placeholder="Search dishes, ingredients..." /></div>
+      <div class="categories" id="categoryButtons">
+        <!-- JS populates -->
+      </div>
+    </div>
+
+    <div class="layout">
+      
+
+      <section>
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px">
+          <h2 id="menuTitle">All Items</h2>
+          <div style="color:var(--muted)">Showing <span id="count">0</span> items</div>
+        </div>
+
+        <div class="menu" id="menuGrid">
+          <!-- items injected by JS -->
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <button class="cart-fab" id="openCartBtn">
+    <div>🛒 Cart</div>
+    <div class="cart-count" id="cartCount">0</div>
+  </button>
+
+  <div class="modal-back" id="modalBack">
+    <div class="modal" role="dialog" aria-modal="true">
+      <h3>Your Order</h3>
+      <div id="cartList">No items yet.</div>
+      <div class="cart-summary">
+        <div>Total</div>
+        <div id="cartTotal">₹0</div>
+      </div>
+      <div style="margin-top:12px;display:flex;gap:8px;justify-content:flex-end">
+        <button id="closeCart" style="padding:8px 12px;border-radius:8px;border:1px solid #eee;background:#fff;">Close</button>
+        <button id="placeOrder" style="padding:8px 12px;border-radius:8px;border:0;background:var(--primary);color:#fff;">Place Order</button>
+      </div>
+    </div>
+  </div>
+
+
+    <script src="index.js"></script>
+
+
+</body>
+</html>
